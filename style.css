@@ -1,0 +1,59 @@
+/* Basic Setup */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+}
+
+/* Light Mode Styles */
+.light-mode {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Container Box */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.4s;
+}
+
+/* Button Styling */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Button style change in dark mode */
+.dark-mode button {
+  background-color: #f1f1f1;
+  color: #121212;
+}
+
+.dark-mode button:hover {
+  background-color: #cccccc;
+}
